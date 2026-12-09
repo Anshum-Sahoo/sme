@@ -107,7 +107,7 @@ export default function BankDashboardPage() {
       const res = await fetch(`${API_BASE}/api/applications`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: json_payload_string(payload),
+        body: JSON.stringify(payload),
       });
 
       if (res.ok) {
@@ -124,10 +124,6 @@ export default function BankDashboardPage() {
       setCreating(false);
     }
   };
-
-  function json_payload_string(payload: ApplicationCreatePayload) {
-    return JSON.stringify(payload);
-  }
 
   // Filter application items
   const filteredApplications = applications.filter(app => {
@@ -171,12 +167,12 @@ export default function BankDashboardPage() {
         <div className="h-16 px-4 md:px-8 max-w-[1400px] mx-auto flex items-center justify-between gap-4">
           {/* Logo & Platform Name */}
           <div className="flex items-center gap-3 min-w-0">
-            <div className="w-8 h-8 rounded-lg bg-[#131b2e] text-white flex items-center justify-center font-bold text-sm shadow-sm flex-shrink-0">
-              A
+              <div className="w-8 h-8 rounded-lg bg-[#131b2e] text-white flex items-center justify-center font-bold text-[10px] tracking-tight shadow-sm flex-shrink-0">
+                CF
             </div>
             <div className="flex flex-col min-w-0">
               <span className="text-[11px] uppercase tracking-wider font-medium text-[#505f76] leading-none">
-                Apex Finance
+                CredFlow
               </span>
               <h1 className="text-sm md:text-base font-semibold text-[#161c22] truncate leading-tight">
                 Underwriter Dashboard
@@ -249,8 +245,8 @@ export default function BankDashboardPage() {
           </div>
           <div className="flex items-center gap-2 shrink-0">
             <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-[#e8eef6] text-[#45464d] text-xs font-medium">
-              <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
-              Live Feed
+              <span className="w-2 h-2 rounded-full bg-[#2c776a]" />
+              Demo workspace
             </span>
           </div>
         </div>

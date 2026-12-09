@@ -2,7 +2,7 @@
 
 import React from 'react';
 import Link from 'next/link';
-import { ApexMark, BellIcon, BuildingIcon, GridIcon, ShieldOutlineIcon } from './icons';
+import { CredFlowMark, BellIcon, BuildingIcon, GridIcon, ShieldOutlineIcon } from './icons';
 
 type PortalTab = 'dashboard' | 'consent' | 'facilities';
 
@@ -21,10 +21,10 @@ export default function ConsentShell({ children, active, consentId }: ConsentShe
       <header className="sticky top-0 z-20 w-full border-b border-slate-200/50 bg-[#f6f9ff]/95 backdrop-blur-sm">
         <div className="mx-auto flex w-full max-w-6xl items-center justify-between px-5 pb-3 pt-4">
           <div className="flex items-center gap-2.5">
-            <ApexMark />
+            <CredFlowMark />
             <div className="leading-tight">
               <p className="text-[10px] font-medium uppercase tracking-[0.14em] text-slate-500">
-                Apex Finance
+                CredFlow
               </p>
               <p className="text-[17px] font-semibold tracking-[-0.02em] text-slate-900">
                 Consent Portal

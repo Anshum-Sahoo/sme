@@ -1,20 +1,9 @@
 import './globals.css';
 import type { Metadata } from 'next';
-import { Inter, Roboto_Mono } from 'next/font/google';
-
-const inter = Inter({
-  variable: '--font-inter',
-  subsets: ['latin'],
-});
-
-const robotoMono = Roboto_Mono({
-  variable: '--font-roboto-mono',
-  subsets: ['latin'],
-});
 
 export const metadata: Metadata = {
-  title: 'Apex Finance • Underwriter Cockpit & SME Platform',
-  description: 'Consent-driven SME trade finance underwriting platform prototype.',
+  title: 'CredFlow | SME trade finance demo',
+  description: 'A consent-led SME underwriting prototype using synthetic financial data.',
 };
 
 export default function RootLayout({
@@ -23,7 +12,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en" className={`${inter.variable} ${robotoMono.variable}`}>
+    <html lang="en">
       <body className="antialiased min-h-screen bg-[#f6f9ff]">
         {children}
       </body>

@@ -1,12 +1,12 @@
 import React from 'react';
 
-export function ApexMark({ className = 'h-8 w-8' }: { className?: string }) {
+export function CredFlowMark({ className = 'h-8 w-8' }: { className?: string }) {
   return (
     <div
       className={`flex items-center justify-center rounded-lg bg-[#0f172a] text-white ${className}`}
       aria-hidden
     >
-      <span className="text-[15px] font-semibold tracking-tight">A</span>
+      <span className="text-[10px] font-bold tracking-tight">CF</span>
     </div>
   );
 }

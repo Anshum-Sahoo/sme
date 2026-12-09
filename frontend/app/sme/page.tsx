@@ -3,7 +3,7 @@
 import React, { FormEvent, useState } from 'react';
 import { useRouter } from 'next/navigation';
 import ConsentShell from '@/components/sme/ConsentShell';
-import { CheckCircleIcon, LockIcon } from '@/components/sme/icons';
+import { CheckCircleIcon } from '@/components/sme/icons';
 
 const API_BASE = process.env.NEXT_PUBLIC_API_URL ?? 'http://localhost:8000';
 
@@ -56,11 +56,11 @@ export default function SmeDashboardPage() {
             <div className="flex items-center justify-between gap-3 md:justify-start md:gap-4">
               <span className="inline-flex items-center gap-1.5 rounded-full border border-emerald-200 bg-emerald-50 px-2.5 py-1 text-[11px] font-medium text-emerald-700">
                 <CheckCircleIcon />
-                Verified Institution
+                CredFlow demo
               </span>
               <span className="inline-flex items-center gap-1.5 text-[11px] font-medium text-slate-500">
-                <LockIcon size={13} color="#64748b" />
-                256-bit TLS Encrypted
+                <span className="h-1.5 w-1.5 rounded-full bg-[#2c776a]" />
+                Synthetic data only
               </span>
             </div>
 
