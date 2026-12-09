@@ -2,7 +2,7 @@
 
 import React from 'react';
 import ConsentShell from '@/components/sme/ConsentShell';
-import { BankIcon, CheckCircleIcon, LockIcon } from '@/components/sme/icons';
+import { BankIcon, CheckCircleIcon } from '@/components/sme/icons';
 
 export default function SmeFacilitiesPage() {
   return (
@@ -11,11 +11,11 @@ export default function SmeFacilitiesPage() {
         <div className="flex items-center justify-between gap-3">
           <span className="inline-flex items-center gap-1.5 rounded-full border border-emerald-200 bg-emerald-50 px-2.5 py-1 text-[11px] font-medium text-emerald-700">
             <CheckCircleIcon />
-            Verified Institution
+            CredFlow demo
           </span>
           <span className="inline-flex items-center gap-1.5 text-[11px] font-medium text-slate-500">
-            <LockIcon size={13} color="#64748b" />
-            256-bit TLS Encrypted
+            <span className="h-1.5 w-1.5 rounded-full bg-[#2c776a]" />
+            Synthetic data only
           </span>
         </div>
 

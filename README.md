@@ -764,6 +764,10 @@ sme-trade-finance/
 │   │   │
 │   │   └── sme/
 │   │       ├── page.tsx
+│   │       ├── dashboard/
+│   │       │   └── page.tsx
+│   │       ├── facilities/
+│   │       │   └── page.tsx
 │   │       └── [consent_id]/
 │   │           └── page.tsx
 │   │
@@ -772,11 +776,8 @@ sme-trade-finance/
 │   │   │   ├── RiskDashboard.tsx
 │   │   │   └── types.ts
 │   │   └── sme/
-│   │       ├── ConsentActions.tsx
 │   │       ├── ConsentShell.tsx
-│   │       ├── icons.tsx
-│   │       ├── scopeCatalog.ts
-│   │       └── types.ts
+│   │       └── icons.tsx
 │   │
 │   ├── package.json
 │   └── ...
